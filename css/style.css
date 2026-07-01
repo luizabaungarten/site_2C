@@ -1,0 +1,8 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background: linear-gradient(to center, rgb(255, 228, 176), rgb(255, 209, 124));
+}
